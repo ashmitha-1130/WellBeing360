@@ -12,7 +12,7 @@ public class UserDto {
 	
 	public User toEntity() {
 		User user = new User();
-		user.setUser_id(this.user_id);
+		user.setUserId(this.user_id);
 		user.setUsername(this.username);
 		user.setEmail(this.email);
 		user.setPassword(this.password);
@@ -21,7 +21,7 @@ public class UserDto {
 		
 	}
 	public UserDto(User user) {
-		this.user_id = user.getUser_id();
+		this.user_id = user.getUserId();
 		this.username = user.getUsername();
 		this.email = user.getEmail();
 		this.password = user.getPassword();
