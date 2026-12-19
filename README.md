@@ -39,3 +39,57 @@ Boost focus and goal achievement with:
 ## 🎯 Why This Project?
 
 WellBeing360 brings together wellness and productivity in a meaningful, data-driven way. It’s built with clean architecture, secure authentication, real-time tracking, and engaging visual insights — making it ideal for users who want to improve their well-being and productivity, and for developers who want to showcase skills in both **frontend** and **backend development**.
+
+---
+
+## Open Source
+
+WellBeing360 is an open-source project aimed at bringing personal wellness and productivity management together in a unified platform.
+
+The project welcomes community feedback, feature suggestions, bug reports, and code contributions.
+
+## Contributing
+
+Contributions are welcome!
+
+You can contribute by:
+
+- Reporting bugs and technical issues.
+- Suggesting new features and improvements.
+- Improving documentation.
+- Enhancing accessibility and user experience.
+- Contributing code and automated tests.
+
+### How to Contribute
+
+1. Fork this repository.
+2. Clone your fork to your local machine.
+3. Create a new branch for your changes.
+4. Implement and test your improvements.
+5. Commit your changes with a descriptive message.
+6. Push your branch to GitHub.
+7. Submit a pull request describing your changes.
+
+## Proposed Roadmap
+
+- [ ] Improve developer setup documentation.
+- [ ] Expand automated test coverage.
+- [ ] Enhance accessibility and responsive design.
+- [ ] Improve API documentation.
+- [ ] Review privacy and security practices.
+- [ ] Encourage community-driven improvements.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## Maintainer
+
+**Ashmitha Sunil**
+
+GitHub: [@ashmitha-1130](https://github.com/ashmitha-1130)
+
+## Support
+
+If you find this project useful, consider starring the repository, sharing feedback, or contributing to its development.
+
